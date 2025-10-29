@@ -1,96 +1,89 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>AGAVE++</title>
-  <style>
-    :root{
-      --bg:#0a0a0a;
-      --panel:#111319;
-      --panel-2:#0e1016;
-      --text:#e7ebff;
-      --muted:#9aa4b2;
-      --grad-a:#21d3c3;   /* turquoise */
-      --grad-b:#6a42ff;   /* purple */
-      --ring: rgba(106,66,255,.35);
-    }
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0; background:radial-gradient(1200px 800px at 20% -10%,#122,transparent),
-                         radial-gradient(1000px 700px at 100% 0,#181034,transparent),
-                         var(--bg);
-      color:var(--text); font:16px/1.5 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial;
-      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
-    }
-    .wrap{display:grid; grid-template-columns:260px 1fr; gap:14px; height:100%; padding:16px}
-    /* Sidebar */
-    .side{
-      background:linear-gradient(180deg,rgba(106,66,255,.08),rgba(33,211,195,.04));
-      border:1px solid #202436; border-radius:16px; padding:16px; position:relative; overflow:hidden;
-    }
-    .brand{
-      display:flex; align-items:baseline; gap:10px; margin-bottom:14px;
-    }
-    .logo{
-      font-weight:800; letter-spacing:.04em; font-size:22px;
-      background:linear-gradient(180deg,var(--grad-a),var(--grad-b));
-      -webkit-background-clip:text; background-clip:text; color:transparent;
-      text-shadow:0 0 24px rgba(106,66,255,.35);
-    }
-    .plus{
-      font-size:.85em; margin-left:2px; padding:2px 6px; border-radius:10px;
-      background:linear-gradient(90deg,rgba(33,211,195,.22),rgba(106,66,255,.22));
-      border:1px solid rgba(106,66,255,.25); color:#b6c2ff;
-    }
-    .nav a{
-      display:flex; align-items:center; gap:10px; padding:10px 12px; border-radius:10px;
-      color:var(--text); text-decoration:none; border:1px solid transparent;
-    }
-    .nav a:hover{background:#131621; border-color:#262b3d}
-    .nav .pill{
-      margin-left:auto; font-size:12px; padding:2px 8px; border-radius:999px;
-      background:rgba(106,66,255,.15); color:#cbd3ff; border:1px solid rgba(106,66,255,.3);
-    }
-    .foot{
-      position:absolute; inset:auto 12px 12px; font-size:12px; color:var(--muted);
-      border-top:1px solid #1d2233; padding-top:10px;
-    }
+AGAVE++ — Redefined for Next-Generation Solana Validator Infrastructure
+Overview
 
-    /* Main area */
-    .main{
-      display:grid; grid-template-rows:auto auto 1fr; gap:14px; min-height:0;
-    }
-    .hero{
-      background:linear-gradient(180deg,rgba(33,211,195,.08),rgba(106,66,255,.06));
-      border:1px solid #1e2336; border-radius:16px; padding:22px 24px; position:relative; overflow:hidden;
-    }
-    .title{
-      font-weight:900; font-size:48px; line-height:1.05; letter-spacing:.02em; margin:0 0 6px;
-      background:linear-gradient(180deg,var(--grad-a),var(--grad-b));
-      -webkit-background-clip:text; background-clip:text; color:transparent;
-      filter:drop-shadow(0 0 18px var(--ring));
-    }
-    .subtitle{color:#b7c1d7; margin:0}
-    .cta{margin-top:16px; display:flex; gap:10px; flex-wrap:wrap}
-    .btn{
-      padding:10px 14px; border-radius:12px; border:1px solid #2a2f45; background:#131827; color:#e7ebff;
-      text-decoration:none; font-weight:600; transition:transform .1s ease;
-    }
-    .btn:hover{transform:translateY(-1px); border-color:#38405f}
-    .btn.grad{
-      background:linear-gradient(90deg,var(--grad-a),var(--grad-b)); color:#051013; border:none;
-      box-shadow:0 8px 30px -10px var(--ring);
-    }
+AGAVE++ represents the forked and enhanced evolution of the Agave Validator client, originally derived from the core Solana Validator client code originally maintained by Solana Labs. With AGAVE++, we are stepping into a new era of validator infrastructure — optimized for ultra-low latency, maximal decentralization, and next-gen features tailored to the high-throughput demands of the Solana ecosystem.
 
-    .stats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px}
-    .card{
-      background:var(--panel); border:1px solid #1c2133; border-radius:14px; padding:14px;
-    }
-    .k{font-size:12px; color:var(--muted); margin-bottom:4px}
-    .v{font-size:22px; font-weight:800}
+Why a Fork & Why AGAVE++
 
-    .viz{
-      position:relative; min-height:0; background:var(--panel-2); border:1px solid #1b2031;
-      border-radius:16px; ov
+The Solana ecosystem has long benefitted from a strong client code base, but a single-client paradigm carries inherent risk (single-point-of-failure, slower iteration cycle). The Agave client marked a strategic fork by Anza Technology to address this and usher in multi-client resilience. 
+Helius
++3
+Helius
++3
+Helius
++3
+
+AGAVE++ builds upon this by taking the Agave codebase and applying specialized enhancements focused on validator operators, enterprise-scale RPC nodes, stake-market efficiency, and custom monitoring/observability extensions.
+
+All of this is designed with your (validator operator + ecosystem participant) needs in mind — performance, reliability, modularity, and future-proofing.
+
+Core Features & Enhancements
+High-Performance Infrastructure
+
+Engineered for ultra-fast block production, optimized ledger IO, and efficient resource-use on modern server hardware. AGAVE++ inherits the enhanced scheduling, ledger tooling, and binary optimizations introduced in Agave v2.x and beyond. 
+Helius
++2
+Helius
++2
+
+Support for advanced runtime features: improved vote propagation, advanced I/O scheduling (e.g., io_uring support), and modular plugin architecture for custom telemetry/analytics. 
+GitHub
++1
+
+Modular & Operator-Friendly
+
+Operators gain access to “plug-and-play” modules for stake analytics, performance dashboards, network-health alerts, and dynamic resource-scaling — built on top of the AGAVE++ binary.
+
+Build scripts and deployment templates (Docker, Kubernetes, bare-metal) provided so that you can spin up validator + RPC complement in under an hour with best-practice defaults.
+
+Ecosystem-Focused
+
+AGAVE++ is fully aligned with multi-client diversity strategies within the Solana network — maintaining compatibility while offering operator differentiation. 
+Helius
+
+Enhanced observability and telemetry designed to integrate seamlessly with Tier-1 ecosystem tooling (prometheus, grafana, Kraken, Flintrock) so ecosystem metrics flow into your tooling stack.
+
+Community-friendly plugin-system: Write your own modules (e.g., for transaction filtering, mempool analytics, stake-pool integrations) and deploy them alongside the core AGAVE++ runtime.
+
+Stake & Validator Operator Benefits
+
+High-uptime and low-latency infrastructure means improved block production probability, better fee capture and higher reliability for delegators.
+
+Transparent metrics and dashboards help build trust with your community and delegators — crucial in today’s competitive validator operator market.
+
+Modular scripts handle routine maintenance, snapshot management, ledger purging, hardware health checks, and upgrade pipelines — reducing operational overhead and risk.
+
+Migration Path & Compatibility
+
+AGAVE++ inherits full compatibility with the Solana v1.18+ runtime and ledger format — meaning you can transition smoothly from existing validator clients (including the prior Agave binary or older solana-validator setups). 
+GitHub
++1
+
+We recommend operators prepare to migrate ahead of the v2.0+ release milestones, as the broader ecosystem transitions to multi-client architecture and deprecation of legacy binaries.
+
+Extensive documentation and migration checklists included: hardware recommendations, software dependencies, network/configuration guidelines, logging and monitoring setup.
+
+Why AGAVE++ Matters for the Ecosystem
+
+By adopting AGAVE++, validator operators contribute to stronger network decentralization (reducing client‐monoculture risk) and resilient consensus across the Solana ecosystem. 
+Helius
+
+The performance enhancements translate into real user-impact — faster confirmations, stronger throughput, and more predictable finality.
+
+Developers building on Solana benefit indirectly: a more robust validator layer means fewer system-wide interruptions, smoother upgrades, and stronger guarantees for the program execution layer.
+
+Getting Started
+
+Download or clone the AGAVE++ repository (forked from Anza’s Agave repo) and review the build instructions.
+
+Provision your validator or RPC-node hardware: recommended specs available in the docs (e.g., high-clock CPU, NVMe storage, ECC RAM, low-latency network).
+
+Deploy using our provided templates or follow the “quick-start” CLI workflow for snapshot bootstrap, ledger catch-up and gossip registration.
+
+Monitor node health and performance via the built-in dashboards; delegate stake, engage community communications, and iterate on your operator stack using the plugin modules.
+
+Keep your version updated — AGAVE++ plans frequent releases to deliver bugfixes, optimizations and next-gen features in alignment with the Solana roadmap.
+
+Conclusion
+
+AGAVE++ is not merely a branded fork — it is an intentional leap forward in validator infrastructure for the Solana ecosystem. By adopting AGAVE++, you’re positioning your node for long-term relevance, high performance, and operational excellence in a rapidly maturing ecosystem. Whether you’re already running a validator or planning to enter the space, AGAVE++ is the next step in building a resilient, competitive, and modular validator stack.
